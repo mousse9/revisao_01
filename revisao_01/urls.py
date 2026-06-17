@@ -1,5 +1,5 @@
 """
-URL configuration for revisao_01 project.
+URL configuration for atv01 project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/6.0/topics/http/urls/
@@ -16,8 +16,13 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-
+from core.views import *
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('', inicial, name='inicial'),
+    path('cadastro', cadastro, name='cadastro'),
+    path('sucesso', sucesso, name='sucesso'),
 ]
+
+
